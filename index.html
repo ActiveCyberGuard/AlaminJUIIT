@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f1a">
+<meta property="og:title" content="Md. Al-Amin | Portfolio">
+<meta property="og:description" content="BSc in ICT student at IIT, Jahangirnagar University — cybersecurity, DevSecOps and software development.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237c6cff'/%3E%3Ctext x='32' y='45' font-size='36' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3EA%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Portfolio of Md. Al-Amin — BSc in ICT student at IIT, Jahangirnagar University.">
+<title>Md. Al-Amin | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<nav>
+  <div class="wrap navrow">
+    <div class="logo">AL-AMIN</div>
+    <ul class="navlinks" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#extra">Activities</a></li>
+      <li><a href="#courses">Course Certificates</a></li>
+      <li><a href="#blog">Tour &amp; Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<section id="home" class="hero">
+  <div class="wrap herogrid">
+    <div>
+      <p class="tag">Hello, I'm</p>
+      <h1>Md. Al-Amin</h1>
+      <h3>Student, Institute of Information Technology (IIT), Jahangirnagar University</h3>
+      <div class="btns">
+        <a href="#" id="cvViewBtn" class="btn btn-primary" target="_blank" rel="noopener">📄 View CV</a>
+        <a href="#" id="cvDownloadBtn" class="btn btn-ghost" target="_blank" rel="noopener">⬇ Download CV</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+      <div class="social-row" data-socials></div>
+    </div>
+    <div class="avatar-wrap">
+      <span class="pill blood">A(+ve)</span>
+      <img class="avatar" src="images/al.png" alt="Al-Amin" id="profileImg" data-fb="avatar">
+      <span class="pill uni">🎓 IIT, JU</span>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <p class="stag reveal">About Me</p>
+    <h2 class="stitle reveal">About Me</h2>
+    <div class="sline reveal"></div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm Md. Al-Amin, currently studying at the Institute of Information Technology (IIT), Jahangirnagar University. I have a deep interest in technology, cybersecurity and software development. Learning new things and building real-world solutions is what I love doing most.</p>
+        <ul class="info-list">
+          <li><b>Name:</b> Md. Al-Amin</li>
+          <li><b>Degree:</b> BSc in ICT</li>
+          <li><b>University:</b> <a class="ulink" href="https://juniv.edu/" target="_blank" rel="noopener">Jahangirnagar University ↗</a></li>
+          <li><b>Institute:</b> <a class="ulink" href="https://juniv.edu/institute/iit" target="_blank" rel="noopener">Institute of Information Technology (IIT) ↗</a></li>
+          <li><b>Blood Group:</b> A+</li>
+          <li><b>Phone:</b> +8801627457836</li>
+          <li><b>Email:</b> mdalamin7e7@gmail.com</li>
+        </ul>
+        <div class="btns" style="margin-top:20px;">
+          <a href="#" class="btn btn-primary cv-link" target="_blank" rel="noopener">⬇ Download CV</a>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3 style="margin-bottom:6px;">Academic CGPA</h3>
+        <div class="cgpa-avg">
+          <span class="num" id="avgNum">0.00</span>
+          <span style="color:var(--muted); font-size:.85rem;">/ 4.00 (Average)</span>
+        </div>
+        <div class="cgpa-chart"><canvas id="cgpaChart"></canvas></div>
+      </div>
+    </div>
+
+    <div class="exp-block reveal">
+      <h3 class="exp-h">Experiences</h3>
+      <div class="exp-card" id="expCard">
+        <div>
+          <div class="exp-top">
+            <div>
+              <div class="exp-role">Intern — Business IT Division</div>
+              <div class="exp-org"><a href="https://www.sonalibank.com.bd/" target="_blank" rel="noopener">Sonali Bank PLC ↗</a></div>
+            </div>
+            <span class="exp-date">09 Aug 2026 – 09 Nov 2026</span>
+          </div>
+          <p class="exp-desc">A full-time, onsite internship covering the entire 4th year 1st semester of our academic course plan.</p>
+          <div class="exp-learn-h">What I learned:</div>
+          <ul class="exp-tags">
+            <li>Linux, Networking &amp; DevOps Fundamentals</li>
+            <li>Git &amp; Version Control</li>
+            <li>Docker &amp; Containerization</li>
+            <li>CI/CD</li>
+            <li>Cloud &amp; Infrastructure</li>
+            <li>IaC &amp; Config Management</li>
+            <li>Kubernetes &amp; Helm</li>
+            <li>DevSecOps &amp; Application Security</li>
+            <li>Monitoring, Logging &amp; Incident Response</li>
+            <li>Advanced DevSecOps</li>
+            <li>Final Production-Style Capstone</li>
+          </ul>
+          <div class="exp-links">
+            <button type="button" class="btn btn-primary" id="supBtn">👥 Supervisors</button>
+            <button type="button" class="btn btn-primary" id="projBtn">🚀 Internship Project</button>
+            <a class="btn btn-primary" href="https://github.com/ActiveCyberGuard/DevSecOps-Internship-Learning-Journey" target="_blank" rel="noopener">💻 Learning Documentation (GitHub)</a>
+          </div>
+        </div>
+        <div class="exp-cert" id="expCert" style="display:none;">
+          <img id="expCertImg" src="" alt="Internship Certificate">
+          <span>View Larger ↗</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-block reveal" id="projects">
+      <h3 class="exp-h">Projects</h3>
+      <div class="proj-grid" id="projGrid"></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="background:var(--bg2);">
+  <div class="wrap">
+    <p class="stag reveal">What I Know</p>
+    <h2 class="stitle reveal">Skills</h2>
+    <div class="sline reveal"></div>
+    <div class="skills-grid reveal" id="skillsGrid"></div>
+  </div>
+</section>
+
+<section id="extra">
+  <div class="wrap">
+    <p class="stag reveal">University Life</p>
+    <h2 class="stitle reveal">Extra-Curricular Certificates</h2>
+    <div class="sline reveal"></div>
+    <div class="cert-grid reveal" id="extraGrid"></div>
+  </div>
+</section>
+
+<section id="courses" style="background:var(--bg2);">
+  <div class="wrap">
+    <p class="stag reveal">Learning</p>
+    <h2 class="stitle reveal">Course Certificates</h2>
+    <div class="sline reveal"></div>
+    <div class="cert-grid reveal" id="courseGrid"></div>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="wrap">
+    <p class="stag reveal">Memories</p>
+    <h2 class="stitle reveal">Tour &amp; Blog</h2>
+    <div class="sline reveal"></div>
+    <div class="blog-grid reveal" id="blogGrid"></div>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--bg2);">
+  <div class="wrap">
+    <p class="stag reveal">Get In Touch</p>
+    <h2 class="stitle reveal">Contact</h2>
+    <div class="sline reveal"></div>
+    <div class="contact-layout reveal">
+      <div>
+        <span class="open-badge"><i></i> Open to messages</span>
+        <p class="contact-intro">Have a question, an opportunity or just want to say hello? Fill in the form or reach me directly through any of the channels below.</p>
+        <div class="contact-info">
+          <div class="contact-item"><div class="ic">✉</div><div class="meta"><b>Email</b><a class="mail-link" href="mailto:mdalamin7e7@gmail.com">mdalamin7e7@gmail.com</a></div><button type="button" class="copy-btn" data-copy="mdalamin7e7@gmail.com">Copy</button></div>
+          <div class="contact-item"><div class="ic">📞</div><div class="meta"><b>Phone</b><a href="tel:+8801627457836">+8801627457836</a></div><button type="button" class="copy-btn" data-copy="+8801627457836">Copy</button></div>
+          <div class="contact-item"><div class="ic">💬</div><div class="meta"><b>WhatsApp</b><a href="https://wa.me/8801627457836" target="_blank" rel="noopener">+8801627457836</a></div></div>
+          <div class="contact-item"><div class="ic">💻</div><div class="meta"><b>GitHub</b><a href="https://github.com/ActiveCyberGuard" target="_blank" rel="noopener">ActiveCyberGuard</a></div></div>
+          <div class="contact-item"><div class="ic">💼</div><div class="meta"><b>LinkedIn</b><a href="https://www.linkedin.com/in/md-al-amin-72558a403/" target="_blank" rel="noopener">md-al-amin</a></div></div>
+        </div>
+      </div>
+
+      <div class="form-card" id="formCard">
+        <div class="form-head">
+          <h3>Send me a message</h3>
+          <p class="form-sub">I'll get back to you as soon as I can.</p>
+          <div class="chips-label">What's this about?</div>
+          <div class="chips" id="chips">
+            <button type="button" class="chip active" data-topic="General">👋 General</button>
+            <button type="button" class="chip" data-topic="Job / Internship">💼 Job / Internship</button>
+            <button type="button" class="chip" data-topic="Collaboration">🤝 Collaboration</button>
+            <button type="button" class="chip" data-topic="Question">❓ Question</button>
+          </div>
+        </div>
+        <form id="contactForm" novalidate>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="frow">
+            <div class="field" data-f="name">
+              <input type="text" id="fName" name="name" placeholder=" " autocomplete="name" required>
+              <label for="fName">Your name</label>
+              <div class="err">Please enter your name.</div>
+            </div>
+            <div class="field" data-f="email">
+              <input type="email" id="fEmail" name="email" placeholder=" " autocomplete="email" required>
+              <label for="fEmail">Your email</label>
+              <div class="err">Please enter a valid email address.</div>
+            </div>
+          </div>
+          <div class="field" data-f="message">
+            <textarea id="fMsg" name="message" placeholder=" " maxlength="1000" required></textarea>
+            <label for="fMsg">Your message</label>
+            <div class="err">Please write a message (at least 10 characters).</div>
+          </div>
+          <div class="counter-line" id="counterLine"><span>Be as detailed as you like</span><span><span id="msgCount">0</span> / 1000</span></div>
+          <button type="submit" class="btn btn-primary send-btn" id="sendBtn"><span class="spin"></span><span id="sendLbl">Send Message</span><span class="arrow">➤</span></button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <svg class="check" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38"/><path d="M26 44l11 11 21-24"/></svg>
+          <h3>Thank you!</h3>
+          <p id="successText">Your message is ready.</p>
+          <button type="button" class="btn btn-ghost" id="againBtn">✍ Write another message</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-min">
+    <div>© <span id="yr"></span> Md. Al-Amin</div>
+    <div class="social-row" data-socials></div>
+    <div class="counter">👁 Visitors: <b id="visitCount">…</b></div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+<div id="toast"></div>
+
+<template id="socialTpl">
+  <a class="social" href="https://github.com/ActiveCyberGuard" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.1 3.29 9.43 7.86 10.96.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.7 5.38-5.28 5.67.42.36.78 1.08.78 2.18v3.23c0 .32.21.67.8.56A10.53 10.53 0 0 0 23.5 12C23.5 5.74 18.27.5 12 .5z"/></svg></a>
+  <a class="social" href="https://www.linkedin.com/in/md-al-amin-72558a403/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+  <a class="social mail-link" href="mailto:mdalamin7e7@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2.2V17h16V7.2l-8 6-8-6zm.6-.2 7.4 5.5L19.4 7H4.6z"/></svg></a>
+  <a class="social" href="tel:+8801627457836" aria-label="Phone"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.5.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.5.1.4 0 .8-.3 1L6.6 10.8z"/></svg></a>
+  <a class="social" href="https://wa.me/8801627457836" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+</template>
+
+<!-- Detail viewer: certificates, activities and tour posts (multi-photo) -->
+<div class="modal-bg" id="modalBg" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div class="modal-head">
+      <div><h4 id="modalTitle"></h4><p id="modalMeta"></p></div>
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">✕</button>
+    </div>
+    <div class="m-media" id="mMedia" title="Tap to enlarge">
+      <img id="modalImg" src="" alt="">
+      <button type="button" class="m-nav prev" id="mPrev" aria-label="Previous photo">‹</button>
+      <button type="button" class="m-nav next" id="mNext" aria-label="Next photo">›</button>
+      <span class="m-hint">🔍 Tap to enlarge</span>
+      <span class="m-count" id="mCount"></span>
+    </div>
+    <div class="m-thumbs" id="mThumbs"></div>
+    <p class="blog-full-text" id="modalText" style="white-space:pre-line;"></p>
+    <div class="modal-actions">
+      <a id="modalDownload" class="btn btn-primary" target="_blank" rel="noopener" download>⬇ Download</a>
+      <button type="button" id="modalFull" class="btn btn-ghost">🔍 View Full Size</button>
+    </div>
+  </div>
+</div>
+
+<!-- Info panel: supervisors / internship project -->
+<div class="modal-bg" id="panelBg" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+  <div class="modal-box wide">
+    <div class="modal-head">
+      <div><h4 id="panelTitle"></h4><p id="panelSub"></p></div>
+      <button type="button" class="modal-close" id="panelClose" aria-label="Close panel">✕</button>
+    </div>
+    <div id="panelBody"></div>
+  </div>
+</div>
+
+<!-- Full-size lightbox with Back button -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <div class="lb-top">
+    <button type="button" class="lb-btn" id="lbBack">← <span class="lbl">Back</span></button>
+    <div class="lb-title" id="lbTitle"></div>
+    <div class="lb-right">
+      <a class="lb-btn" id="lbDl" target="_blank" rel="noopener" download>⬇ <span class="lbl">Download</span></a>
+      <button type="button" class="lb-btn" id="lbClose">✕ <span class="lbl">Close</span></button>
+    </div>
+  </div>
+  <button type="button" class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" src="" alt=""></div>
+  <button type="button" class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
