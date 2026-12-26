@@ -55,7 +55,7 @@ const projects = [
   {
     name: "Sar Seba",
     tools: ["HTML", "CSS", "JavaScript"],
-    image: "images/sar-seba.png",
+    image: "images/sar-seba.PNG",
     desc: "Lets the Department of Agriculture calculate the country's total cultivable land and see which fertilizer is needed in what quantity in each area, helping to prevent fertilizer shortages.",
     live: "https://activecyberguard.github.io/sar-seba/",
     github: "https://github.com/ActiveCyberGuard/sar-seba"
